@@ -1,0 +1,35 @@
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 内部工具与状态目录
+.dsh-research/
+.tmp/
+wstmp/
+
+# 论文写作过程与排版辅助脚本（仅保留在本地，不上传仓库）
+论文编写/01_流程与计划/
+论文编写/02_论文正文/
+论文编写/README.md
+代码/build_paper_docx.py
+代码/md2docx.py
+代码/pdf_extract.py
+
+# 原始文献库、教材与大体积原始数据（请在本地按 README 自行下载）
+论文资料/
+代码/results/freq_clean.csv
+代码/results/sev_clean.csv
+代码/results/04_oof_preds.npz
+代码/results/00_sample_splits.npz
+代码/install_log.txt
+代码/legacy_generators/
+代码/smoke_output/
+
+# 办公软件临时锁文件
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.DS_Store
+Thumbs.db

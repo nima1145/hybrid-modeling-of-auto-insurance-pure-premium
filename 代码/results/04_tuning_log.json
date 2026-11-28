@@ -1,0 +1,50 @@
+{
+  "n_trials": 12,
+  "tweedie_p": 1.1,
+  "models": {
+    "端到端XGBoost": {
+      "best_params": {
+        "max_depth": 6,
+        "eta": 0.023263020799575884,
+        "subsample": 0.750987862146157,
+        "colsample_bytree": 0.9903649448029029,
+        "min_child_weight": 10.055349560205634,
+        "reg_lambda": 1.9697472850072908
+      },
+      "best_val_dev": 87.188
+    },
+    "端到端LightGBM": {
+      "best_params": {
+        "num_leaves": 36,
+        "learning_rate": 0.02240860329632411,
+        "subsample": 0.718731944215496,
+        "colsample_bytree": 0.9939357008141131,
+        "min_child_samples": 89,
+        "reg_lambda": 0.9859235901899226
+      },
+      "best_val_dev": 86.9026
+    },
+    "LightGBM频率端": {
+      "best_params": {
+        "num_leaves": 60,
+        "learning_rate": 0.09362470016868234,
+        "subsample": 0.9435564546519026,
+        "colsample_bytree": 0.7012042954934334,
+        "min_child_samples": 102,
+        "reg_lambda": 3.7802842767187887
+      },
+      "best_val_pois_dev": 0.23664
+    },
+    "LightGBM严重度端": {
+      "best_params": {
+        "num_leaves": 28,
+        "learning_rate": 0.04137505175491494,
+        "subsample": 0.8560859870300519,
+        "colsample_bytree": 0.7868022234069324,
+        "min_child_samples": 99,
+        "reg_lambda": 4.580997258116714
+      },
+      "best_val_gamma_dev": 2.4529
+    }
+  }
+}

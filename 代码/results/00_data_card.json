@@ -1,0 +1,200 @@
+{
+  "dataset": "freMTPL2 (CASdatasets R package)",
+  "freq_rows": 677991,
+  "sev_rows": 26444,
+  "positive_claim_policies": 24944,
+  "positive_claim_rate": 0.036791,
+  "zero_claim_rate": 0.963209,
+  "total_claims": 26444,
+  "total_exposure_clipped": 358343.5,
+  "empirical_freq_per_year": 0.073795,
+  "mean_severity_per_claim": 2265.51,
+  "median_severity_per_claim": 1172.0,
+  "p99_severity": 16451.22,
+  "p999_severity": 152223.24,
+  "empirical_pure_premium": 167.18,
+  "gates": {
+    "列名重复": {
+      "freq_pass": true,
+      "sev_pass": true
+    },
+    "行宽一致": {
+      "freq_pass": true,
+      "sev_pass": true
+    },
+    "缺失率": {
+      "freq_pass": true,
+      "sev_pass": true,
+      "freq_max_pct": 0.0,
+      "sev_max_pct": 0.0
+    },
+    "常量列": {
+      "freq_pass": true,
+      "sev_pass": true
+    },
+    "ID唯一性": {
+      "freq_unique": true,
+      "sev_multi_claim_rows": 1500
+    },
+    "不可能值与极值边界": {
+      "freq_neg_pass": true,
+      "sev_pos_pass": true,
+      "exposure_gt1_count": 1224,
+      "claimnb_gt4_count": 8
+    },
+    "完全重复行": {
+      "freq_dup_rows": 0,
+      "sev_dup_rows": 235,
+      "note": "sev表235条重复为同保单同金额多次理赔，属正常业务现象，予以保留"
+    },
+    "EPV": {
+      "freq_epv": 2771.6,
+      "sev_epv": 2938.2,
+      "pass": true
+    }
+  },
+  "freq_vars": {
+    "IDpol": {
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 677991,
+      "min": 1.0,
+      "max": 6114330.0,
+      "mean": 2621885.515909503,
+      "median": 2272157.0,
+      "std": 1641775.7405032811
+    },
+    "ClaimNb": {
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 11,
+      "min": 0.0,
+      "max": 16.0,
+      "mean": 0.039003467597652476,
+      "median": 0.0,
+      "std": 0.20716879773531585
+    },
+    "Exposure": {
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 181,
+      "min": 0.00273224043715847,
+      "max": 2.01,
+      "mean": 0.5287427642298848,
+      "median": 0.49,
+      "std": 0.3644406410614136
+    },
+    "VehPower": {
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 12,
+      "min": 4.0,
+      "max": 15.0,
+      "mean": 6.4546491030116915,
+      "median": 6.0,
+      "std": 2.050914389133136
+    },
+    "VehAge": {
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 78,
+      "min": 0.0,
+      "max": 100.0,
+      "mean": 7.044243950140931,
+      "median": 6.0,
+      "std": 5.666226454632479
+    },
+    "DrivAge": {
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 83,
+      "min": 18.0,
+      "max": 100.0,
+      "mean": 45.49909217084003,
+      "median": 44.0,
+      "std": 14.13744853675562
+    },
+    "BonusMalus": {
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 115,
+      "min": 50.0,
+      "max": 230.0,
+      "mean": 59.76155878175374,
+      "median": 50.0,
+      "std": 15.636712597552112
+    },
+    "VehBrand": {
+      "dtype": "str",
+      "missing": 0,
+      "unique": 11,
+      "min": null,
+      "max": null,
+      "mean": null,
+      "median": null,
+      "std": null
+    },
+    "VehGas": {
+      "dtype": "str",
+      "missing": 0,
+      "unique": 2,
+      "min": null,
+      "max": null,
+      "mean": null,
+      "median": null,
+      "std": null
+    },
+    "Area": {
+      "dtype": "str",
+      "missing": 0,
+      "unique": 6,
+      "min": null,
+      "max": null,
+      "mean": null,
+      "median": null,
+      "std": null
+    },
+    "Density": {
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 1607,
+      "min": 1.0,
+      "max": 27000.0,
+      "mean": 1792.4068564331974,
+      "median": 393.0,
+      "std": 3958.5740567284715
+    },
+    "Region": {
+      "dtype": "str",
+      "missing": 0,
+      "unique": 22,
+      "min": null,
+      "max": null,
+      "mean": null,
+      "median": null,
+      "std": null
+    }
+  },
+  "sev_vars": {
+    "IDpol": {
+      "dtype": "int64",
+      "missing": 0,
+      "unique": 24944,
+      "min": 139.0,
+      "max": 6113971.0,
+      "mean": 2280003.788382998,
+      "median": 2133756.5,
+      "std": 1583004.4545326768
+    },
+    "ClaimAmount": {
+      "dtype": "float64",
+      "missing": 0,
+      "unique": 12255,
+      "min": 1.0,
+      "max": 4075400.56,
+      "mean": 2265.5126493722582,
+      "median": 1172.0,
+      "std": 29371.03111304117
+    }
+  }
+}
